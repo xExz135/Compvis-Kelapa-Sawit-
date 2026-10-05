@@ -1,0 +1,35 @@
+{
+  "dataset_version": "v2 final release documentation candidate",
+  "source_month": "2023-08",
+  "image_type": "UAV RGB orthomosaic-derived canonical tiles",
+  "tile_size_px": 640,
+  "native_gsd_m_px": 0.04080470000000028,
+  "tile_footprint_m": 26.115008000000177,
+  "images": 1352,
+  "accepted_annotations": 9400,
+  "ganoderma_affected_palm_annotations": 722,
+  "survey_negative_normal_palm_annotations": 8678,
+  "split_tile_counts": {
+    "train": 1128,
+    "test": 118,
+    "validation": 106
+  },
+  "split_object_counts": {
+    "train": 8001,
+    "validation": 759,
+    "test": 640
+  },
+  "split_strategy": "geographically disjoint plantation-block holdout",
+  "disease_label_source": "field-derived palm status; RGB review validates crown geometry only",
+  "annotation_method": "human-calibrated semi-automatic crown bbox with risk-based human QC",
+  "canonical_augmentation": "none",
+  "privacy": "operational block codes, persistent palm IDs, and exact UTM coordinates withheld",
+  "candidate_object_instances": 9439,
+  "excluded_candidate_objects": 39,
+  "benchmark_interpretation": "Use supplied geographically disjoint splits; survey-negative/normal is not laboratory-confirmed healthy.",
+  "limitations": [
+    "single plantation environment",
+    "canonical benchmark uses August 2023 imagery",
+    "no independently field-labelled confounding-stress categories in this release"
+  ]
+}

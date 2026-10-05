@@ -1,0 +1,33 @@
+# Core
+numpy
+pandas
+matplotlib
+seaborn
+pillow
+pyyaml
+tqdm
+scikit-learn
+
+# COCO tooling (used by 02, 03, 07, 08, 09, 10)
+pycocotools
+
+# Notebook 04-06: Ultralytics covers YOLOv5n, YOLOv8n and YOLO11n from one package
+ultralytics>=8.3.0
+
+# Notebook 07: SSD-MobileNet via torchvision
+torch>=2.1.0
+torchvision>=0.16.0
+torchmetrics[detection]
+
+# Notebook 08: EfficientDet
+effdet
+
+# Notebook 09: NanoDet
+# NanoDet has no stable PyPI release compatible with all environments;
+# clone and install from source instead:
+#   git clone https://github.com/RangiLyu/nanodet.git
+#   cd nanodet && pip install -e .
+# Kept out of this file intentionally -- see notebooks/09_nanodet.ipynb.
+
+jupyter
+ipykernel
