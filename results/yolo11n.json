@@ -1,0 +1,19 @@
+{
+  "model_key": "yolo11n",
+  "framework": "ultralytics",
+  "params_millions": 2.59,
+  "model_size_mb": 5.48,
+  "train_epochs": 100,
+  "train_time_sec": 3683.3,
+  "map_50_95": 0.5826222849099217,
+  "map_50": 0.9571424164931881,
+  "precision": 0.8940008243021664,
+  "recall": 0.9407226086668754,
+  "ap_ganoderma_affected_palm": 0.6707790508970344,
+  "ap_survey_negative_normal_palm": 0.4944655189228092,
+  "inference_ms_cpu": 95.19,
+  "inference_ms_gpu": 23.37,
+  "notes": "yolo11n.pt, transfer-learned from COCO weights, 100 epochs budget",
+  "logged_at": "2026-10-16T15:18:22",
+  "python_version": "3.11.14"
+}

@@ -1,0 +1,19 @@
+{
+  "model_key": "ssd_mobilenet",
+  "framework": "torchvision",
+  "params_millions": 2.22,
+  "model_size_mb": 9.19,
+  "train_epochs": 30,
+  "train_time_sec": 2879.9,
+  "map_50_95": 0.35640052116729437,
+  "map_50": 0.8444644882217565,
+  "precision": null,
+  "recall": null,
+  "ap_ganoderma_affected_palm": 0.4017820566195131,
+  "ap_survey_negative_normal_palm": 0.3110189857150756,
+  "inference_ms_cpu": 67.24,
+  "inference_ms_gpu": 114.79,
+  "notes": "ssdlite320_mobilenet_v3_large, COCO-pretrained backbone, custom head",
+  "logged_at": "2026-10-17T06:19:09",
+  "python_version": "3.11.14"
+}

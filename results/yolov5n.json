@@ -1,0 +1,19 @@
+{
+  "model_key": "yolov5n",
+  "framework": "ultralytics",
+  "params_millions": 2.51,
+  "model_size_mb": 5.28,
+  "train_epochs": 100,
+  "train_time_sec": 1774.9,
+  "map_50_95": 0.5201447144480199,
+  "map_50": 0.9426685375829563,
+  "precision": 0.8843564926871061,
+  "recall": 0.9087653665666112,
+  "ap_ganoderma_affected_palm": 0.5976322072190448,
+  "ap_survey_negative_normal_palm": 0.4426572216769954,
+  "inference_ms_cpu": 100.48,
+  "inference_ms_gpu": 22.47,
+  "notes": "yolov5nu.pt, transfer-learned from COCO weights, 100 epochs budget",
+  "logged_at": "2026-10-15T13:05:42",
+  "python_version": "3.11.14"
+}
