@@ -1,0 +1,47 @@
+{
+  "model_key": "ssd_mobilenet",
+  "split": "validation",
+  "images": 106,
+  "ground_truth_objects": 759,
+  "predictions_at_score_floor": 11839,
+  "curve_iou_threshold": 0.5,
+  "confusion_matrix_confidence_threshold": 0.25,
+  "confusion_matrix_iou_threshold": 0.45,
+  "confusion_matrix_rows": [
+    "ganoderma_affected_palm",
+    "survey_negative_normal_palm",
+    "background (predicted)"
+  ],
+  "confusion_matrix_columns": [
+    "ganoderma_affected_palm",
+    "survey_negative_normal_palm",
+    "background (true)"
+  ],
+  "confusion_matrix": [
+    [
+      53,
+      8,
+      8
+    ],
+    [
+      9,
+      657,
+      93
+    ],
+    [
+      0,
+      32,
+      0
+    ]
+  ],
+  "validation_metrics": {
+    "map_50_95": 0.6575275300127692,
+    "map_50": 0.9305941094264741,
+    "map_75": 0.7816321176478065,
+    "ar_100": 0.7506872772712547,
+    "per_class_ap": {
+      "ganoderma_affected_palm": 0.6915115235419199,
+      "survey_negative_normal_palm": 0.6235435364836184
+    }
+  }
+}
